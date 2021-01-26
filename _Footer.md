@@ -1,0 +1,6 @@
+Cintya Natali coronado..sabes que voy a estar ahí para cuidarte no te preocupes por mi 😙 te amo mucho hermosa cuídate mucho Dios te bendiga 😚 estos últimos años fuí la persona más feliz valió la pena , aunque desearía haber tenido unos años a tu lado , el dormir y despertar juntos era vivir plenamente con eso me puedo ir en paz,
+Si el sacrificio de tener un hijo era perder lo más lindo de mi vida contigo Hubiese Sido muy feliz ,jamás te hubiese soltado la mano mi vida .
+Perdóname tu Ami por todas esas veces que no valore tu compañía  y que por estar cansado y por no hacer todo lo que me pedías peliabamos jamás imaginé que la vida fuera tan dura y que un día te apartaría de mi,
+Perdón si fracase no fue mi intención 😔 siempre tuve miedo de no darte todo lo que tú merecías , la vida es justa y no soy digno de ti wee ..
+Lo que más tristeza 😢 me da es que jamás te podré llamar mi linda esposa. 
+Siempre estuve muy orgulloso de ti wee jamás lo olvides . Recuerdame con mucho cariño y amor. Siempre estaré enamorado de ti mi cuyito hermoso 💕 
