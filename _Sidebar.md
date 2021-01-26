@@ -1,1 +1,1 @@
-[https://github.com/fliploko/cintya-Nataly-coronado.wiki.git](www.cintyanatalycoronadoteamowee)
+[https://fliploko/cintya-Nataly-coronado(www.cintyanatalycoronadoteamowee.com)
